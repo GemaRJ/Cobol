@@ -1,0 +1,11 @@
+# Archivos de configuracion de IntelliJ IDEA
+.idea/
+*.iml
+
+# Ejecutables y archivos temporales de compilacion (GnuCOBOL / Windows)
+*.exe
+*.out
+*.obj
+*.dll
+*.so
+*.dylib
