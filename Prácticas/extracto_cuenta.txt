@@ -1,0 +1,2 @@
+INGRESO | seguro | +100.00 EUR
+RETIRO  | libros | -    500.00 EUR
