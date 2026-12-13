@@ -1,0 +1,2 @@
+INGRESO | Nomina mensual | +1800.00 EUR
+RETIRO  | Compra supermercado | -85.40 EUR
