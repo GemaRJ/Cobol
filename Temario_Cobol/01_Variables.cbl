@@ -9,17 +9,17 @@ PROGRAM-ID. VARIABLES-CONSOLA.
 DATA DIVISION.
 WORKING-STORAGE SECTION.
 
-*> 1. VARIABLES BASICAS (Clausula PIC = longitud y tipo de dato)
-*>    PIC X(30)   -> Texto (alfanumerico) de 30 caracteres
-*>    PIC 9(4)    -> Numero entero de 4 digitos
-*>    PIC 9(3)V99 -> Numero con 3 enteros y 2 decimales (V = coma implicita)
-*>    PIC X       -> 1 caracter (ideal para indicadores tipo S/N)
+*> 1. VARIABLES BÁSICAS (Clausula PIC = longitud y tipo de dato)
+*>    PIC X(30)   -> Texto (alfanumérico) de 30 caracteres
+*>    PIC 9(4)    -> Numero entero de 4 dígitos
+*>    PIC 9(3)V99 -> Numero con 3 enteros y 2 decimales (V = coma implícita)
+*>    PIC X       -> 1 carácter (ideal para indicadores tipo S/N)
 01 WS-TEXTO          PIC X(30)     VALUE "Soy un dato tipo texto".
 01 WS-NUMERO         PIC 9(4)      VALUE 5.
 01 WS-DECIMAL        PIC 9(3)V99   VALUE 1.50.
 01 WS-ACTIVO         PIC X         VALUE "S".
 
-*> 2. VARIABLE DE EDICION (Formato limpio para mostrar decimales)
+*> 2. VARIABLE DE EDICIÓN (Formato limpio para mostrar decimales)
 *>    Z oculta ceros a la izquierda; .99 imprime punto y dos decimales
 01 WS-DECIMAL-EDIT   PIC Z(2)9.99.
 
@@ -53,7 +53,7 @@ MAIN-PROGRAMA.
     DISPLAY "Cual es tu edad? ".
     ACCEPT WS-EDAD-TXT.
 
-    *> Convierte el texto leido a numero (FUNCTION NUMVAL)
+    *> Convierte el texto leído a numero (FUNCTION NUMVAL)
     COMPUTE WS-EDAD-NUM = FUNCTION NUMVAL(FUNCTION TRIM(WS-EDAD-TXT)).
 
     *> D) MOSTRAR RESULTADOS INTRODUCIDOS
@@ -64,4 +64,3 @@ MAIN-PROGRAMA.
 
     *> Finaliza el programa (dejar siempre una linea en blanco debajo)
     STOP RUN.
-    
