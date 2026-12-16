@@ -6,7 +6,7 @@ Repositorio personal de estudio y práctica de **COBOL** (compilado con **GnuCOB
 
 * **`Temario_Cobol/`**: lecciones teóricas numeradas de `00` a `07` (`00_Introduccion.cbl` hasta `07_Modularizacion.cbl`), cubriendo divisiones, variables (`PIC` y edición), funciones intrínsecas, condicionales (`IF` / `EVALUATE`), bucles (`PERFORM`), tablas (`OCCURS`), ficheros secuenciales (`LINE SEQUENTIAL`) y modularización con párrafos y notas sobre `CALL`.
 * **`Prácticas/`**: ejercicios prácticos (`01_hola_banco.cbl` hasta `07_cajero_modular.cbl`) para aplicar cada bloque en escenarios de cajero, validación, extractos y modularización.
-* **`.gitignore`**: mantiene el repositorio limpio evitando versionar binarios (`*.exe`) y archivos auxiliares no deseados.
+
 
 ## Compilación y ejecución
 
